@@ -1,0 +1,21 @@
+CLASSIFICATION
+Logistic Regression: CV accuracy = 0.9791
+KNN: CV accuracy = 0.9507
+SVM: CV accuracy = 0.9862
+Selected: SVM; held-out accuracy = 0.9722
+              precision    recall  f1-score   support
+
+     class_0       1.00      1.00      1.00        12
+     class_1       0.93      1.00      0.97        14
+     class_2       1.00      0.90      0.95        10
+
+    accuracy                           0.97        36
+   macro avg       0.98      0.97      0.97        36
+weighted avg       0.97      0.97      0.97        36
+
+REGRESSION
+Dummy: CV MSE = 561.4171
+Linear: CV MSE = 13.7045
+Polynomial degree 2: CV MSE = 1.9217
+Selected: Polynomial degree 2; held-out MSE = 2.4866, R2 = 0.9969
+Actual vs predicted: [(np.float64(33.18), np.float64(32.86)), (np.float64(33.72), np.float64(35.31)), (np.float64(49.48), np.float64(48.7)), (np.float64(102.5), np.float64(99.91))]
